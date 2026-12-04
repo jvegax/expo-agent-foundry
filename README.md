@@ -1,6 +1,6 @@
 # expo-agent-foundry
 
-[![skills.sh](https://skills.sh/b/jvegax/expo-agent-foundry)](https://skills.sh/jvegax/expo-agent-foundry)
+[![skills.sh](https://skills.sh/b/jvegax/expo-agent-foundry)](https://www.skills.sh/jvegax/expo-agent-foundry/expo-agent-foundry)
 
 An agent skill that tells your coding agent **where every file goes** in the `src/` of a scalable Expo app (Expo SDK 58, Expo Router), what it is called, which folder may import which, and how to prove it with a zero-dependency checker.
 
